@@ -1,5 +1,3 @@
-# RV16-G15-FPGA
-B.Tech Digital VLSI Circuits – Group G15, Task 15: System Bus and Data RAM
 # G15 — Task 15: System Bus and Data RAM
 
 **Project:** RV16 Processor  
