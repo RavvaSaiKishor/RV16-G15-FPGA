@@ -293,18 +293,9 @@ The reported path traverses the address-selection and read-data return logic. Th
 - The slave interfaces are intended to connect to the assigned memory-mapped peripherals.
 - Full-system integration and physical ZCU104 board-level testing have not been performed as part of this standalone task verification.
 
----
 
-## 7. Remaining Scope and Limitations
 
-- The bus timing report is a post-synthesis input-to-output estimate. A routed timing result would require the relevant implementation flow and appropriate I/O constraints.
-- The data-memory timing summary reports slack against the applied 50 MHz clock constraint; the slack values should not be presented as propagation delay.
-- Full-system integration has not yet been verified.
-- Physical ZCU104 board-level testing has not yet been completed.
-
----
-
-## 8. Reproducing the Simulation
+## 7. Reproducing the Simulation
 
 From the extracted project root, with Icarus Verilog and GNU Make installed and available on `PATH`, run:
 
