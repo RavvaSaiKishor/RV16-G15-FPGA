@@ -1,0 +1,378 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date              : Sun Nov 29 18:38:28 2026
+| Host              : kishor running 64-bit major release  (build 9200)
+| Command           : report_timing -delay_type max -max_paths 10 -input_pins -nets -file bus_timing_paths.rpt
+| Design            : bus
+| Device            : xczu7ev-ffvc1156
+| Speed File        : -2  PRODUCTION 1.31 12-08-2025
+| Design State      : Synthesized
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[0]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[0]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[0]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[0]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[0]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[0]
+                                                                      r  m_rdata_OBUF[0]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[0]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[0]
+                                                                      r  m_rdata[0]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[10]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[10]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[10]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[10]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[10]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[10]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[10]
+                                                                      r  m_rdata_OBUF[10]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[10]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[10]
+                                                                      r  m_rdata[10]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[11]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[11]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[11]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[11]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[11]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[11]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[11]
+                                                                      r  m_rdata_OBUF[11]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[11]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[11]
+                                                                      r  m_rdata[11]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[12]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[12]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[12]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[12]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[12]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[12]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[12]
+                                                                      r  m_rdata_OBUF[12]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[12]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[12]
+                                                                      r  m_rdata[12]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[13]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[13]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[13]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[13]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[13]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[13]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[13]
+                                                                      r  m_rdata_OBUF[13]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[13]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[13]
+                                                                      r  m_rdata[13]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[14]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[14]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[14]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[14]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[14]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[14]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[14]
+                                                                      r  m_rdata_OBUF[14]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[14]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[14]
+                                                                      r  m_rdata[14]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[15]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[15]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[15]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[15]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[15]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[15]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[15]
+                                                                      r  m_rdata_OBUF[15]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[15]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[15]
+                                                                      r  m_rdata[15]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[1]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[1]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[1]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[1]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[1]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[1]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[1]
+                                                                      r  m_rdata_OBUF[1]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[1]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[1]
+                                                                      r  m_rdata[1]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[2]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[2]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[2]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[2]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[2]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[2]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[2]
+                                                                      r  m_rdata_OBUF[2]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[2]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[2]
+                                                                      r  m_rdata[2]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 m_addr[14]
+                            (input port)
+  Destination:            m_rdata[3]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.232ns  (logic 1.780ns (55.073%)  route 1.452ns (44.927%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=1 LUT5=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  m_addr[14]
+                         net (fo=0)                   0.000     0.000    m_addr_IBUF[14]_inst/I
+                                                                      f  m_addr_IBUF[14]_inst/INBUF_INST/PAD
+                         INBUF (Prop_INBUF_PAD_O)     0.582     0.582 f  m_addr_IBUF[14]_inst/INBUF_INST/O
+                         net (fo=1, unplaced)         0.000     0.582    m_addr_IBUF[14]_inst/OUT
+                                                                      f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/I
+                         IBUFCTRL (Prop_IBUFCTRL_I_O)
+                                                      0.000     0.582 f  m_addr_IBUF[14]_inst/IBUFCTRL_INST/O
+                         net (fo=5, unplaced)         0.478     1.060    s_addr_OBUF[14]
+                                                                      f  s_req_OBUF[4]_inst_i_2/I0
+                         LUT5 (Prop_LUT5_I0_O)        0.163     1.223 r  s_req_OBUF[4]_inst_i_2/O
+                         net (fo=20, unplaced)        0.235     1.458    s_req_OBUF[4]_inst_i_2_n_0
+                                                                      r  m_rdata_OBUF[3]_inst_i_3/I2
+                         LUT4 (Prop_LUT4_I2_O)        0.038     1.496 r  m_rdata_OBUF[3]_inst_i_3/O
+                         net (fo=1, unplaced)         0.186     1.682    m_rdata_OBUF[3]_inst_i_3_n_0
+                                                                      r  m_rdata_OBUF[3]_inst_i_1/I4
+                         LUT6 (Prop_LUT6_I4_O)        0.038     1.720 r  m_rdata_OBUF[3]_inst_i_1/O
+                         net (fo=1, unplaced)         0.553     2.273    m_rdata_OBUF[3]
+                                                                      r  m_rdata_OBUF[3]_inst/I
+                         OBUF (Prop_OBUF_I_O)         0.959     3.232 r  m_rdata_OBUF[3]_inst/O
+                         net (fo=0)                   0.000     3.232    m_rdata[3]
+                                                                      r  m_rdata[3]
+  -------------------------------------------------------------------    -------------------
+
+
+
+
